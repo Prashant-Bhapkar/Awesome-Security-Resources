@@ -64,6 +64,7 @@
 
 - [DeHashed](https://www.dehashed.com/) - Search engine for leaked credentials and breach data.
 - [SecurityTrails](https://securitytrails.com/) - Current and historical DNS, WHOIS and subdomain data.
+- [Shodan](https://www.shodan.io/) - Search engine for internet-connected devices, indexing open ports, services and banners across the internet.
 - [Uncover](https://github.com/projectdiscovery/uncover) - Queries the APIs of multiple internet search engines to quickly discover exposed hosts.
 
 #### Web Technology Fingerprinting
