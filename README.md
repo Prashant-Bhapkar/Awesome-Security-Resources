@@ -59,6 +59,7 @@
 - [KnockMail](https://github.com/4w4k3/KnockMail) - Verifies whether an email address exists.
 - [Phonebook.cz](https://phonebook.cz/) - Lists domains, email addresses and URLs related to a target domain.
 - [theHarvester](https://github.com/laramies/theHarvester) - Gathers emails, names, subdomains, IPs and URLs from public sources.
+- [UserSearch](https://usersearch.com/) - Researches email addresses, usernames and phone numbers through integrated OSINT providers; full access requires an account and premium data is paid.
 
 #### Search Engines
 
