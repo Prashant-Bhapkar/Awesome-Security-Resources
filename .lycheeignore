@@ -3,3 +3,6 @@
 
 # Sophos blog: rejects automated HTTP/2 requests
 ^https://www\.sophos\.com/
+
+# crt.sh: frequently overloaded (timeouts, 404 and 502 responses)
+^https://crt\.sh/
