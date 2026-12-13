@@ -1,0 +1,81 @@
+name: Weekly Maintainer Digest
+
+# Every Sunday, opens an issue assigned to the repo owner listing pull requests
+# and new issues that need attention. Skips when there is nothing to review.
+
+on:
+  schedule:
+    - cron: "30 3 * * 0" # every Sunday at 03:30 UTC (09:00 IST)
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: read
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const maintainer = owner;
+            const LABEL = 'maintainer-digest';
+            const now = Date.now();
+            const days = (d) => Math.floor((now - new Date(d)) / 86400000);
+            // Names are written without "@" so contributors are not notified.
+            const line = (item, extra) => `- [#${item.number}](${item.html_url}) ${item.title} (by ${item.user.login}, ${extra})`;
+
+            // Open pull requests from others, and whether the maintainer has replied
+            const prs = await github.paginate(github.rest.pulls.list, { owner, repo, state: 'open', per_page: 100 });
+            const waiting = [];
+            const others = [];
+            for (const pr of prs) {
+              if (pr.user.login === maintainer) continue;
+              const [comments, reviews] = await Promise.all([
+                github.paginate(github.rest.issues.listComments, { owner, repo, issue_number: pr.number, per_page: 100 }),
+                github.paginate(github.rest.pulls.listReviews, { owner, repo, pull_number: pr.number, per_page: 100 }),
+              ]);
+              const replied = [...comments, ...reviews].some((c) => c.user && c.user.login === maintainer);
+              if (replied) others.push(line(pr, `last activity ${days(pr.updated_at)} days ago`));
+              else waiting.push(line(pr, `open ${days(pr.created_at)} days`));
+            }
+
+            // Issues opened by others in the last 7 days (including broken-link reports)
+            const since = new Date(now - 7 * 86400000).toISOString();
+            const newIssues = (await github.paginate(github.rest.issues.listForRepo, { owner, repo, state: 'open', since, per_page: 100 }))
+              .filter((i) => !i.pull_request && i.user.login !== maintainer && days(i.created_at) <= 7
+                && !i.labels.some((l) => l.name === LABEL))
+              .map((i) => line(i, `opened ${days(i.created_at)} days ago`));
+
+            // Close last week's digest
+            const old = await github.paginate(github.rest.issues.listForRepo, { owner, repo, state: 'open', labels: LABEL, per_page: 100 });
+            for (const issue of old) {
+              await github.rest.issues.update({ owner, repo, issue_number: issue.number, state: 'closed', state_reason: 'completed' });
+            }
+
+            if (waiting.length === 0 && newIssues.length === 0) {
+              core.info('Nothing needs attention this week. No digest created.');
+              return;
+            }
+
+            const section = (title, rows) => rows.length ? `### ${title} (${rows.length})\n\n${rows.join('\n')}\n` : '';
+            const body = [
+              'Here is what needs your attention this week.\n',
+              section('Pull requests waiting for your first reply', waiting),
+              section('New issues this week', newIssues),
+              section('Other open pull requests', others),
+              '---',
+              '_Created every Sunday by `.github/workflows/maintainer-digest.yml`. Last week\'s digest is closed automatically._',
+            ].filter(Boolean).join('\n');
+
+            const date = new Date().toISOString().slice(0, 10);
+            const created = await github.rest.issues.create({
+              owner, repo,
+              title: `Weekly maintainer digest (${date})`,
+              body,
+              labels: [LABEL],
+              assignees: [maintainer],
+            });
+            core.info(`Created digest #${created.data.number}`);
