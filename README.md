@@ -140,7 +140,7 @@ _Nothing here yet. [Help add the first entries!](https://github.com/Prashant-Bha
 
 ### AppSec & DevSecOps
 
-_Nothing here yet. [Help add the first entries!](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)_
+- [npm-install-audit](https://github.com/cryptostrapon/npm-install-audit) - Read-only CLI and GitHub Action that checks a repository you did not write for install hooks and other code that runs before or during npm install.
 
 ### AI, LLM & Agent Security
 
