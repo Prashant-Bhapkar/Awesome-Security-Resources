@@ -86,6 +86,7 @@
 #### Scanners & Proxies
 
 - [Nikto](https://github.com/sullo/nikto) - Web server scanner that checks for thousands of dangerous files, outdated software and misconfigurations. [@Article](https://www.freecodecamp.org/news/an-introduction-to-web-server-scanning-with-nikto/)
+- [Nuclei](https://github.com/projectdiscovery/nuclei) - Fast, template-based vulnerability scanner with thousands of community-contributed detection templates.
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) - Automates detecting and exploiting SQL injection flaws.
 - [ZAP](https://github.com/zaproxy/zaproxy) - Free, open-source web application scanner and intercepting proxy (formerly OWASP ZAP). [@Website](https://www.zaproxy.org/)
 
