@@ -216,6 +216,7 @@ _Nothing here yet. [Help add the first entries!](https://github.com/Prashant-Bha
 ### YouTube Channels
 
 - [Bug Bounty Reports Explained](https://www.youtube.com/c/BugBountyReportsExplained)
+- [CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live)
 - [Farah Hawa](https://www.youtube.com/c/FarahHawa)
 - [HackerSploit](https://www.youtube.com/c/HackerSploit)
 - [Intigriti](https://www.youtube.com/c/intigriti)
