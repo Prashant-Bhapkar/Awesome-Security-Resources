@@ -58,6 +58,7 @@
 - [Hunter.io](https://hunter.io/) - Finds and verifies professional email addresses for a domain.
 - [KnockMail](https://github.com/4w4k3/KnockMail) - Verifies whether an email address exists.
 - [Phonebook.cz](https://phonebook.cz/) - Lists domains, email addresses and URLs related to a target domain.
+- [ScrapingRabbit Email Verifier](https://scrapingrabbit.com/free-tools/email-verifier) - Checks an email address's format and mail servers, and flags disposable, free and role addresses.
 - [theHarvester](https://github.com/laramies/theHarvester) - Gathers emails, names, subdomains, IPs and URLs from public sources.
 
 #### Search Engines
