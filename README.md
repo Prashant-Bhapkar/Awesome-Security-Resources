@@ -145,7 +145,7 @@ _Nothing here yet. [Help add the first entries!](https://github.com/Prashant-Bha
 
 ### AI, LLM & Agent Security
 
-_Nothing here yet. [Help add the first entries!](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)_
+- [Beacon Firewall](https://beaconfirewall.com) - Offline prompt-injection firewall for AI agents that checks tool outputs, emails, documents and MCP tool descriptions before the agent acts, in about 0.2 ms per check, fully offline. Free for individual developers, closed-source engine.
 
 ### Mobile Security
 
