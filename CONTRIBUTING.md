@@ -9,6 +9,7 @@ By participating in this project, you agree to follow our [Code of Conduct](CODE
 - **Add a resource:** pick a [good first issue](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or add a tool you know.
 - **Suggest a resource:** don't want to make a pull request? [Open a suggestion](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues/new/choose) and someone else can add it.
 - **Fix something:** a broken link, a wrong description or an entry in the wrong place.
+- **Share your own project:** post it in [Show & Tell](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/discussions/categories/show-and-tell). See [Sharing your own project](#sharing-your-own-project).
 
 ## Contribution guidelines
 
@@ -21,8 +22,24 @@ Please make sure your pull request follows these rules before submitting:
 - **No duplicates.** Search the repo first to make sure the resource isn't already listed.
 - **Working links only.** Check that every link opens before submitting.
 - **Prefer established resources.** Tools should be actively maintained and reasonably well known in the community.
+- **No self-promotion of new projects.** If you made it or work for it, read [Sharing your own project](#sharing-your-own-project) first.
 - **No harmful content.** Malware builders, DoS/DDoS tools and anything intended to harm others will not be accepted.
 - **One resource per pull request,** with a clear title such as `Add <Tool> to <Section>`.
+
+## Sharing your own project
+
+Built a security tool, write a blog or run a channel? We'd love to see it, but please **start in [Show & Tell](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/discussions/categories/show-and-tell)** instead of opening a pull request. The community can try it there and give feedback.
+
+Your own project can be added to the list once it:
+
+- has been public for at least **3 months**,
+- shows **real adoption**, for example 100+ GitHub stars, or articles and talks about it,
+- is **actively maintained** and documented, and
+- is **open source** or has a genuinely useful **free tier**.
+
+When it meets these, you're welcome to open a pull request. **Say that you're affiliated** in the pull request.
+
+Pull requests from vendors for commercial services, paid placement requests, and accounts that submit the same project to many lists will be closed without review. Maintainers decide what is included, and meeting the criteria doesn't guarantee acceptance.
 
 ## How to add a resource
 

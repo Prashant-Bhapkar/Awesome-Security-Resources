@@ -12,4 +12,9 @@
 - [ ] All links open correctly
 - [ ] It is not malware, a DoS tool or anything intended to harm others
 
+## Affiliation
+
+- [ ] I am **not** affiliated with this resource
+- [ ] I **am** affiliated (author, maintainer, employee or paid), and it meets the [criteria for your own project](../CONTRIBUTING.md#sharing-your-own-project)
+
 See the [contribution guidelines](../CONTRIBUTING.md) for details.

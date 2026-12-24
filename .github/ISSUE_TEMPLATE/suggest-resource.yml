@@ -54,6 +54,17 @@ body:
       description: One or two sentences. This may be used as the entry's description.
     validations:
       required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Are you affiliated with this resource?
+      description: Own projects should be shared in Show & Tell first. See "Sharing your own project" in CONTRIBUTING.md.
+      options:
+        - No, I'm not affiliated
+        - Yes, I made it or maintain it
+        - Yes, I work for or am paid by the company
+    validations:
+      required: true
   - type: checkboxes
     id: pr
     attributes:
