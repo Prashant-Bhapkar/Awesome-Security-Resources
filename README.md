@@ -149,7 +149,7 @@ _Nothing here yet. [Help add the first entries!](https://github.com/Prashant-Bha
 
 ### Mobile Security
 
-_Nothing here yet. [Help add the first entries!](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)_
+- [GrapheneOS Supported Devices](https://secure-os.org/articles/grapheneos-supported-devices/) - Table of the Pixel models with official GrapheneOS builds, their support tier and end-of-support date, checked against the GrapheneOS FAQ.
 
 ## Defensive Security
 
