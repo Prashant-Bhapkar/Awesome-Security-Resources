@@ -94,8 +94,8 @@
 
 - [DirBuster](https://www.kali.org/tools/dirbuster/) - Multi-threaded Java application for brute-forcing directories and file names on web servers.
 - [Dirsearch](https://github.com/maurosoria/dirsearch) - Command-line web path scanner.
-- [Gobuster](https://github.com/OJ/gobuster) - Fast brute-forcing of directories, files, DNS subdomains and virtual hosts.
 - [ffuf](https://github.com/ffuf/ffuf) - Fast web fuzzer for discovering directories, files, parameters and virtual hosts.
+- [Gobuster](https://github.com/OJ/gobuster) - Fast brute-forcing of directories, files, DNS subdomains and virtual hosts.
 
 #### Vulnerability Guides
 
