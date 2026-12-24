@@ -2,11 +2,14 @@
 
 [![Last commit](https://img.shields.io/github/last-commit/Prashant-Bhapkar/Awesome-Security-Resources)](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![GitHub stars](https://img.shields.io/github/stars/Prashant-Bhapkar/Awesome-Security-Resources?style=social)](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/stargazers)
 [![License: MIT](https://img.shields.io/github/license/Prashant-Bhapkar/Awesome-Security-Resources)](LICENSE)
 
 > A curated list of security tools and free learning resources for every area of security, with a special focus on **AI and agent security**. Covers web, mobile, cloud, penetration testing, vulnerability research, bug bounty and defense. For beginners and professionals alike.
 
 **Contributions are welcome!** Read the [contribution guidelines](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md), then open a pull request, or [suggest a resource](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues/new/choose). New here? Pick a [good first issue](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+
+⭐ **If you find this list useful, give it a star.** It helps more people discover it.
 
 ## Contents
 
@@ -39,6 +42,7 @@
   - [News & Blogs](#news--blogs)
   - [YouTube Channels](#youtube-channels)
 - [Community Projects](#community-projects)
+- [Contributors](#contributors)
 - [License](#license)
 - [Disclaimer](#disclaimer)
 
@@ -313,6 +317,14 @@ Projects built by contributors to this repository.
 
 - [IoT Intrusion Detection](Intrusion%20Detection%20System/) - Deep learning model trained on the N-BaIoT dataset to detect IoT botnet attacks.
 - [Subdomain Enumeration Script](Script/SubdomainScript/) - Bash script that combines assetfinder, amass and subfinder, then filters live hosts with httpx.
+
+## Contributors
+
+Thanks to everyone who has contributed to this list!
+
+<a href="https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Prashant-Bhapkar/Awesome-Security-Resources" alt="Contributors" />
+</a>
 
 ## License
 
