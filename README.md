@@ -4,12 +4,19 @@
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/github/license/Prashant-Bhapkar/Awesome-Security-Resources)](LICENSE)
 
-> A curated list of security tools and free learning resources for every area of security: web, mobile, cloud, AI and agents, penetration testing, vulnerability research, bug bounty and defense. For beginners and professionals alike.
+> A curated list of security tools and free learning resources for every area of security, with a special focus on **AI and agent security**. Covers web, mobile, cloud, penetration testing, vulnerability research, bug bounty and defense. For beginners and professionals alike.
 
 **Contributions are welcome!** Read the [contribution guidelines](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md), then open a pull request, or [suggest a resource](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues/new/choose). New here? Pick a [good first issue](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
 ## Contents
 
+- **[AI, LLM & Agent Security](#ai-llm--agent-security)** (featured)
+  - [Frameworks & Standards](#frameworks--standards)
+  - [Red Teaming & Scanners](#red-teaming--scanners)
+  - [Guardrails & Prompt-Injection Defense](#guardrails--prompt-injection-defense)
+  - [Agent & MCP Security](#agent--mcp-security)
+  - [AI for Security](#ai-for-security)
+  - [Learn & Practice](#learn--practice)
 - **Offensive Security**
   - [Reconnaissance & OSINT](#reconnaissance--osint)
   - [Network Scanning & Analysis](#network-scanning--analysis)
@@ -22,7 +29,6 @@
   - [Cloud Security](#cloud-security)
   - [Containers & Kubernetes](#containers--kubernetes)
   - [AppSec & DevSecOps](#appsec--devsecops)
-  - [AI, LLM & Agent Security](#ai-llm--agent-security)
   - [Mobile Security](#mobile-security)
 - **Defensive Security**
   - [Blue Team & Detection](#blue-team--detection)
@@ -37,6 +43,53 @@
 - [Disclaimer](#disclaimer)
 
 ---
+
+## AI, LLM & Agent Security
+
+AI is now part of almost every product, and it brings new attack surfaces: prompt injection, insecure agents and tool use, data leakage and model abuse. This section covers both **securing AI systems** and **using AI for security**.
+
+### Frameworks & Standards
+
+- [Google SAIF](https://saif.google/) - Google's Secure AI Framework, with practical guidance for building and deploying AI systems securely.
+- [MITRE ATLAS](https://atlas.mitre.org/) - Knowledge base of adversary tactics and techniques against AI systems, modeled on MITRE ATT&CK.
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) - Framework for managing the risks of AI systems across their lifecycle.
+- [OWASP AI Exchange](https://owaspai.org/) - Open, community-driven guide to AI security threats and controls.
+- [OWASP Top 10 for Agentic Applications](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) - The most critical security risks for autonomous AI agents and agentic systems.
+
+### Red Teaming & Scanners
+
+- [Adversarial Robustness Toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) - Python library for evaluating and defending machine learning models against evasion, poisoning, extraction and inference attacks.
+- [DeepTeam](https://github.com/confident-ai/deepteam) - Open-source framework for red teaming LLMs and AI agents.
+- [Giskard](https://github.com/Giskard-AI/giskard-oss) - Open-source evaluation and testing library for finding vulnerabilities in LLM applications and agents.
+- [promptfoo](https://github.com/promptfoo/promptfoo) - Test, evaluate and red team LLM apps, agents and RAG pipelines from the command line or CI.
+- [PyRIT](https://github.com/microsoft/PyRIT) - Microsoft's Python Risk Identification Tool for automated red teaming of generative AI systems.
+
+### Guardrails & Prompt-Injection Defense
+
+- [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Framework for adding input and output validation to LLM applications.
+- [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - NVIDIA toolkit for adding programmable guardrails to LLM-based applications.
+- [PurpleLlama](https://github.com/meta-llama/PurpleLlama) - Meta's tools to assess and improve LLM security, including Llama Guard, Prompt Guard, LlamaFirewall and CyberSecEval.
+
+### Agent & MCP Security
+
+- [Agent Scan](https://github.com/snyk/agent-scan) - Security scanner for AI agents, MCP servers and agent skills (formerly mcp-scan).
+- [Agentic Radar](https://github.com/splx-ai/agentic-radar) - Security scanner for LLM agentic workflows that maps agents, tools and their risks.
+- [MCP Security Best Practices](https://modelcontextprotocol.io/docs/draft/tutorials/security/security_best_practices) - Official Model Context Protocol guidance on security risks and mitigations for MCP clients and servers.
+
+### AI for Security
+
+- [PentestGPT](https://github.com/GreyDGL/PentestGPT) - Automated penetration testing framework powered by large language models.
+- [Strix](https://github.com/usestrix/strix) - Open-source AI agents that find and validate vulnerabilities in applications.
+
+### Learn & Practice
+
+- [Damn Vulnerable LLM Agent](https://github.com/ReversecLabs/damn-vulnerable-llm-agent) - Deliberately vulnerable LLM agent for practicing prompt injection attacks.
+- [Embrace The Red](https://embracethered.com/blog/) - Research blog by Johann Rehberger on prompt injection and AI agent exploits.
+- [Gandalf](https://gandalf.lakera.ai/) - Lakera's prompt-injection games where you trick AI models and agents into revealing secrets.
+- [HackAPrompt](https://www.hackaprompt.com/) - Prompt hacking competitions and challenges.
+- [Prompt Airlines](https://promptairlines.com/) - AI security CTF by Wiz: jailbreak an airline customer-service chatbot.
+- [Simon Willison on Prompt Injection](https://simonwillison.net/tags/prompt-injection/) - Long-running series explaining prompt injection and its consequences.
+- [Web LLM Attacks](https://portswigger.net/web-security/llm-attacks) - Free PortSwigger Web Security Academy labs on attacking LLM-integrated web applications.
 
 ## Offensive Security
 
@@ -70,7 +123,9 @@
 #### Web Technology Fingerprinting
 
 - [BuiltWith](https://builtwith.com/) - Shows the technologies a website is built with.
+- [httpx](https://github.com/projectdiscovery/httpx) - Fast HTTP toolkit for probing hosts and detecting technologies, titles and status codes.
 - [Wappalyzer](https://www.wappalyzer.com/) - Browser extension that identifies the technologies used on websites.
+- [WhatWeb](https://github.com/urbanadventurer/WhatWeb) - Identifies the technologies used by websites.
 
 ### Network Scanning & Analysis
 
@@ -116,7 +171,10 @@
 
 ### Exploitation
 
+- [Exploit-DB](https://www.exploit-db.com/) - Archive of public exploits and vulnerable software, searchable offline with searchsploit.
 - [Metasploit Framework](https://github.com/rapid7/metasploit-framework) - The most widely used penetration testing framework for developing and running exploits. [@Rapid7](https://github.com/rapid7)
+- [pwntools](https://github.com/Gallopsled/pwntools) - CTF framework and exploit development library for Python.
+- [Sliver](https://github.com/BishopFox/sliver) - Open-source adversary emulation framework for red teams.
 
 ### Password Attacks
 
@@ -128,41 +186,63 @@
 
 ### Active Directory
 
-_Nothing here yet. [Help add the first entries!](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)_
+- [Certipy](https://github.com/ly4k/Certipy) - Tool for enumerating and abusing Active Directory Certificate Services (AD CS).
+- [PingCastle](https://github.com/netwrix/pingcastle) - Active Directory security assessment tool that produces a risk score and report.
+- [Responder](https://github.com/lgandx/Responder) - LLMNR, NBT-NS and mDNS poisoner for capturing credentials on local networks.
+- [Rubeus](https://github.com/GhostPack/Rubeus) - C# toolset for raw Kerberos interaction and abuse.
 
 ## Cloud & Modern Security
 
 ### Cloud Security
 
-_Nothing here yet. [Help add the first entries!](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)_
+- [Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian) - Rules engine for cloud security, governance and cost policies written as code.
+- [CloudSploit](https://github.com/aquasecurity/cloudsploit) - Detects security risks and misconfigurations in AWS, Azure, GCP and OCI accounts.
+- [Pacu](https://github.com/RhinoSecurityLabs/pacu) - AWS exploitation framework for offensive security testing.
+- [Steampipe](https://github.com/turbot/steampipe) - Query cloud APIs with SQL, widely used for cloud security and compliance checks.
 
 ### Containers & Kubernetes
 
-_Nothing here yet. [Help add the first entries!](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)_
+- [Grype](https://github.com/anchore/grype) - Vulnerability scanner for container images and filesystems.
+- [kube-bench](https://github.com/aquasecurity/kube-bench) - Checks whether Kubernetes is deployed according to the CIS Kubernetes Benchmark.
+- [Kubescape](https://github.com/kubescape/kubescape) - Kubernetes security platform for misconfiguration scanning, compliance and runtime detection.
+- [Syft](https://github.com/anchore/syft) - Generates software bills of materials (SBOMs) from container images and filesystems.
 
 ### AppSec & DevSecOps
 
-_Nothing here yet. [Help add the first entries!](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)_
-
-### AI, LLM & Agent Security
-
-_Nothing here yet. [Help add the first entries!](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)_
+- [Bandit](https://github.com/PyCQA/bandit) - Finds common security issues in Python code.
+- [CodeQL](https://github.com/github/codeql) - GitHub's semantic code analysis engine for finding vulnerabilities with queries.
+- [KICS](https://github.com/Checkmarx/kics) - Finds security issues and misconfigurations in infrastructure as code such as Terraform, Kubernetes and Dockerfiles.
+- [OSV-Scanner](https://github.com/google/osv-scanner) - Scans project dependencies for known vulnerabilities using the OSV database.
+- [OWASP Dependency-Check](https://github.com/dependency-check/DependencyCheck) - Software composition analysis tool that detects publicly disclosed vulnerabilities in project dependencies.
 
 ### Mobile Security
 
-_Nothing here yet. [Help add the first entries!](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)_
+- [Apktool](https://github.com/iBotPeaches/Apktool) - Reverse engineering tool for decoding and rebuilding Android APKs.
+- [JADX](https://github.com/skylot/jadx) - Decompiles Android DEX and APK files to Java source code.
+- [objection](https://github.com/sensepost/objection) - Runtime mobile exploration toolkit powered by Frida.
+- [OWASP MASTG](https://mas.owasp.org/MASTG/) - OWASP Mobile Application Security Testing Guide for Android and iOS. [@GitHub](https://github.com/OWASP/mastg)
 
 ## Defensive Security
 
 ### Blue Team & Detection
 
+- [osquery](https://github.com/osquery/osquery) - Query operating system state with SQL for monitoring and incident response.
 - [Snort 3](https://github.com/snort3/snort3) - Next generation of the Snort open-source intrusion prevention system (IPS).
+- [Suricata](https://github.com/OISF/suricata) - High-performance network IDS, IPS and network security monitoring engine.
+- [Velociraptor](https://github.com/Velocidex/velociraptor) - Endpoint visibility and digital forensics tool for threat hunting and incident response.
+- [YARA](https://github.com/VirusTotal/yara) - Pattern matching tool for identifying and classifying malware.
+- [Zeek](https://github.com/zeek/zeek) - Network security monitoring framework that turns traffic into detailed logs.
 
 ## Learning
 
 ### Bug Bounty
 
 - [Awesome One-liner Bug Bounty](https://github.com/dwisiswant0/awesome-oneliner-bugbounty) - Collection of useful one-line commands for bug bounty hunting.
+- [Bugcrowd](https://www.bugcrowd.com/) - Bug bounty and vulnerability disclosure platform.
+- [HackerOne](https://www.hackerone.com/) - Bug bounty and vulnerability disclosure platform.
+- [HackerOne Hacktivity](https://hackerone.com/hacktivity) - Feed of publicly disclosed bug bounty reports, great for learning.
+- [Intigriti](https://www.intigriti.com/) - European bug bounty and vulnerability disclosure platform.
+- [YesWeHack](https://www.yeswehack.com/) - Bug bounty and vulnerability disclosure platform.
 
 ### Courses
 
