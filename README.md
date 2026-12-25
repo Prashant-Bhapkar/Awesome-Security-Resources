@@ -3,9 +3,12 @@
 [![Last commit](https://img.shields.io/github/last-commit/Prashant-Bhapkar/Awesome-Security-Resources)](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![GitHub stars](https://img.shields.io/github/stars/Prashant-Bhapkar/Awesome-Security-Resources?style=social)](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/stargazers)
+[![Website](https://img.shields.io/badge/website-live-22d3ee)](https://prashant-bhapkar.github.io/Awesome-Security-Resources/)
 [![License: MIT](https://img.shields.io/github/license/Prashant-Bhapkar/Awesome-Security-Resources)](LICENSE)
 
 > A curated list of security tools and free learning resources for every area of security, with a special focus on **AI and agent security**. Covers web, mobile, cloud, penetration testing, vulnerability research, bug bounty and defense. For beginners and professionals alike.
+
+🚀 **[Try the interactive website](https://prashant-bhapkar.github.io/Awesome-Security-Resources/)**: search every resource and follow step-by-step learning paths, starting with AI & LLM Security.
 
 **Contributions are welcome!** Read the [contribution guidelines](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md), then open a pull request, or [suggest a resource](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues/new/choose). New here? Pick a [good first issue](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
