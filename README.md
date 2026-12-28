@@ -2,7 +2,7 @@
 
 [![Last commit](https://img.shields.io/github/last-commit/Prashant-Bhapkar/Awesome-Security-Resources)](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![GitHub stars](https://img.shields.io/github/stars/Prashant-Bhapkar/Awesome-Security-Resources?style=social)](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/Prashant-Bhapkar/Awesome-Security-Resources?style=social)](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources)
 [![Website](https://img.shields.io/badge/website-live-22d3ee)](https://prashant-bhapkar.github.io/Awesome-Security-Resources/)
 [![License: MIT](https://img.shields.io/github/license/Prashant-Bhapkar/Awesome-Security-Resources)](LICENSE)
 
