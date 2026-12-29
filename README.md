@@ -83,6 +83,8 @@ AI is now part of almost every product, and it brings new attack surfaces: promp
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar) - Security scanner for LLM agentic workflows that maps agents, tools and their risks.
 - [MCP Security Best Practices](https://modelcontextprotocol.io/docs/draft/tutorials/security/security_best_practices) - Official Model Context Protocol guidance on security risks and mitigations for MCP clients and servers.
 
+- [agent-security-skills](https://github.com/piyush295/agent-security-skills) - 20 security skills for AI agents (SOC, phishing, forensics, incident response) plus a dependency-free scanner that checks a skill or MCP config before install.
+
 ### AI for Security
 
 - [PentestGPT](https://github.com/GreyDGL/PentestGPT) - Automated penetration testing framework powered by large language models.
